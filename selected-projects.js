@@ -529,5 +529,101 @@ window.SELECTED_PROJECTS = [
     "checkedAt": "2026-11-13",
     "imageWidth": 1274,
     "imageHeight": 717
+  },
+  {
+    "id": "into-the-habitat",
+    "name": "走进栖息地",
+    "shortName": "走进栖息地",
+    "english": "INTO THE HABITAT",
+    "category": "creative",
+    "kind": "3D 纸艺动物园",
+    "year": "2026",
+    "status": "浏览器互动作品",
+    "label": "交互导览",
+    "summary": "沿着纸艺地图上的环形步道，探索六座栖息地展馆。进入观察窗环视动物群，打开物种档案，转动模型辨认花纹和体态。",
+    "image": "./assets/projects/habitat-overview.jpg",
+    "alt": "走进栖息地的纸艺地图，环形步道串联海岸、森林、雪原、高原、湿地与草原",
+    "imageLabel": "纸艺动物园全景 · 项目实机画面",
+    "cover": "scene",
+    "repo": "https://github.com/shijinxiang/into-the-habitat",
+    "tags": [
+      "Three.js",
+      "WebGL",
+      "JavaScript",
+      "Papercraft"
+    ],
+    "platform": "桌面与移动浏览器",
+    "deliverable": "互动地图、展馆与物种档案",
+    "highlights": [
+      "六个栖息地展馆",
+      "纸艺场景与三维动物模型",
+      "键盘与触屏操作"
+    ],
+    "context": "在动物园看见长颈鹿，怎么分辨它属于哪一种？在草原馆打开网纹长颈鹿的档案，可以转动模型，观察深色斑块之间的浅色细线，再对照它的栖息地和生活习性。",
+    "approach": "用 Three.js 构建地图与展馆。地图上的纸片沿折线立起，镜头随选中的馆标推进。进入馆内后，场景按需加载动物模型和环境纹理，物种档案与观察窗共用同一份动物资料。",
+    "result": "海洋、雪原、高原、湿地飞禽、草原和森林六馆都可从地图进入。馆内可以环视、切换展馆和查阅物种档案，也能通过独立地址回到指定展馆或动物。",
+    "note": "在项目根目录启动本地 HTTP 服务，用支持 WebGL 的浏览器打开首页。首次进入展馆时会加载三维模型。",
+    "features": [
+      {
+        "title": "从纸面走进展馆",
+        "body": "海浪、芦苇与飞鸟在纸艺地图上轻轻移动。选择馆标，镜头会推近入口，显示环境介绍和动物名录。"
+      },
+      {
+        "title": "从观察窗到动物档案",
+        "body": "拖动视角观察动物群，点开名录即可查看物种特征、食物和生活习性。模型支持拖动旋转与键盘控制。"
+      },
+      {
+        "title": "适配不同屏幕",
+        "body": "在手机上用双指缩放地图，展开目录定位展馆。移动端降低阴影与景深采样开销，静置时减少重绘。"
+      }
+    ],
+    "flow": [
+      "缩放地图",
+      "定位展馆",
+      "环视栖息地",
+      "查看动物档案"
+    ],
+    "gallery": [
+      {
+        "src": "./assets/projects/habitat-overview.jpg",
+        "alt": "纸艺动物园全景，环形步道连接六个展区",
+        "caption": "纸艺地图 · 全园视角",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "src": "./assets/projects/habitat-map.jpg",
+        "alt": "带有全景复位和展馆目录的互动地图",
+        "caption": "全园导览 · 地图与展馆入口",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "src": "./assets/projects/habitat-preview.jpg",
+        "alt": "草原馆的纸艺遮阳棚、环境介绍和馆内动物名录",
+        "caption": "草原馆 · 展馆预览",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "src": "./assets/projects/habitat-savanna.jpg",
+        "alt": "草原观察窗中的斑马、长颈鹿、草原象和狮群",
+        "caption": "草原馆 · 三维观察窗",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "src": "./assets/projects/habitat-giraffe.jpg",
+        "alt": "网纹长颈鹿的模型、识别要点和物种资料",
+        "caption": "物种档案 · 网纹长颈鹿",
+        "width": 1280,
+        "height": 720
+      }
+    ],
+    "number": "08",
+    "checkedAt": "2026-12-15",
+    "imageWidth": 1280,
+    "imageHeight": 720,
+    "source": "https://github.com/shijinxiang/into-the-habitat/tree/e9f48b091fc80d3dcc7ca28603aaeca9aab42601"
   }
 ];
